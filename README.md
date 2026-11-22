@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="José Miguel Gómez — Senior Software Engineer · AI Engineer · Running an autonomous software factory" src="assets/banner-light.svg" width="100%">
+</picture>
+
 # Hi, I'm José Miguel Gómez
 
 Senior Software Engineer and AI Engineer based in Lima, Peru. I build AI agents and LLM-powered automation on top of solid backend engineering, and I take them to production.

@@ -11,6 +11,8 @@ Senior Software Engineer and AI Engineer based in Lima, Peru. I build AI systems
 - Designed an LLM automation pipeline that cut incident triage time by 92%, from 20 minutes to under 90 seconds.
 - Currently pursuing an MS in Applied AI at Golden Gate University.
 
+**On this profile:** most repositories were built by my [autonomous software factory](#autonomous-software-factory) and are listed in its [catalog](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory). My own [games and apps](#games-and-apps) are listed separately below.
+
 ## Autonomous Software Factory
 
 My main project. An autonomous factory that designs, builds, tests, audits and documents production-grade software overnight, while a human approves what gets built and reviews every pull request.
@@ -49,6 +51,21 @@ Where one generation is not enough, the factory's architect splits the work into
 **Unreal Engine agent toolsets** for the Unreal Engine 5.8 MCP server, delivered with no human fix: [asset intake](https://github.com/Trysac/u801-ue-asset-intake-toolset), [captures](https://github.com/Trysac/u802-ue-capture-toolset), [render profiles](https://github.com/Trysac/u803-ue-render-profiles-toolset) and [performance probes](https://github.com/Trysac/u804-ue-perf-probe-toolset).
 
 **All delivered projects:** [browse the catalog](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory)
+
+## Games and apps
+
+Projects of my own, outside the factory, each playable in the browser from its repository page. More on [itch.io](https://trysac.itch.io/).
+
+| Project | What it is |
+|---|---|
+| [g001-alba-secret-history](https://github.com/Trysac/g001-alba-secret-history) | First-person horror game (Unity 6) |
+| [g002-embervale](https://github.com/Trysac/g002-embervale) | 3D turn-based RPG (Unity 6) |
+| [g006-plunder-isles](https://github.com/Trysac/g006-plunder-isles) | 2D pirate platformer (Godot 4.7) |
+| [g007-qapaq-inqa](https://github.com/Trysac/g007-qapaq-inqa) | 2D pixel-art platformer about the Inca (Unity 6) |
+| [g018-enigma-cipher](https://github.com/Trysac/g018-enigma-cipher) | Interactive Enigma rotor cipher simulator (Unity 6) |
+| [a001-fit-for-food](https://github.com/Trysac/a001-fit-for-food) | Offline calorie and weight tracker (Flutter) |
+
+**All games:** [17 games](https://github.com/Trysac?tab=repositories&q=topic%3Agame), plus the Enigma simulator and the Flutter app above.
 
 ## Tech I work with
 

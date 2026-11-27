@@ -5,7 +5,7 @@
 
 # Hi, I'm José Miguel Gómez
 
-Senior Software Engineer and AI Engineer based in Lima, Peru. I build AI agents and LLM-powered automation on top of solid backend engineering, and I take them to production.
+Senior Software Engineer and AI Engineer based in Lima, Peru. I build AI systems (agents, LLM pipelines, and the evaluation and guardrails around them) and take them to production, in whatever language the problem needs.
 
 - 6+ years building backend systems, including a platform with 500K+ users and 30M+ daily transactions.
 - Designed an LLM automation pipeline that cut incident triage time by 92%, from 20 minutes to under 90 seconds.
@@ -52,7 +52,7 @@ Where one generation is not enough, the factory's architect splits the work into
 
 ## Tech I work with
 
-- **Languages:** Java, Go, Python, TypeScript, Rust
+- **Languages:** language-agnostic by design: the factory's 374 projects span 13 languages: Python, TypeScript, Go, Java, C#, Rust, Kotlin, C++, Ruby, PHP, Scala, Elixir and Dart.
 - **AI and agents:** Anthropic, Gemini and Vertex AI, DeepSeek, OpenAI, LangGraph, CrewAI, RAG, tool calling, structured outputs, evals, MCP
 - **Backend and architecture:** Spring Boot, FastAPI, Node.js, microservices, Hexagonal Architecture, DDD, CQRS
 - **Data and cloud:** PostgreSQL, pgvector, Redis, AWS, Google Cloud, Azure, Docker, Kubernetes, GitHub Actions

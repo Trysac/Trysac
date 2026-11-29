@@ -86,9 +86,9 @@ The GitHub repositories are playable in the browser from their pages. **All game
 ## Tech I work with
 
 - **Languages:** language-agnostic by design: the factory's 374 projects span 13 languages: Python, TypeScript, Go, Java, C#, Rust, Kotlin, C++, Ruby, PHP, Scala, Elixir and Dart.
-- **AI and agents:** Anthropic, Gemini and Vertex AI, DeepSeek, RAG, tool calling, structured outputs, evals, MCP
+- **AI and agents:** Anthropic, Gemini and Vertex AI, DeepSeek, OpenAI, LangGraph, CrewAI, RAG, tool calling, structured outputs, evals, MCP
 - **Backend and architecture:** Spring Boot, FastAPI, Node.js, microservices, Hexagonal Architecture, DDD, CQRS
-- **Data and cloud:** PostgreSQL, pgvector, Redis, AWS, Google Cloud, Azure, Docker, Kubernetes
+- **Data and cloud:** PostgreSQL, pgvector, Redis, AWS, Google Cloud, Azure, Docker, Kubernetes, GitHub Actions
 - **AI-assisted development:** Claude Code, Cursor, GitHub Copilot
 
 ## Get in touch

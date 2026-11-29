@@ -11,7 +11,20 @@ Senior Software Engineer and AI Engineer based in Lima, Peru. I build AI systems
 - Designed an LLM automation pipeline that cut incident triage time by 92%, from 20 minutes to under 90 seconds.
 - Currently pursuing an MS in Applied AI at Golden Gate University.
 
-**On this profile:** most repositories were built by my [autonomous software factory](#autonomous-software-factory) and are listed in its [catalog](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory). My own [games and apps](#games-and-apps) are listed separately below.
+**On this profile:** [AI agents and MCP servers](#ai-agents-and-mcp-servers) I build, my [autonomous software factory](#autonomous-software-factory) and what it delivered, and my own [games](#games). Private systems with live demos are on my portfolio: [josemiguelgomez.dev](https://josemiguelgomez.dev/en/).
+
+## AI agents and MCP servers
+
+| Project | What it is |
+|---|---|
+| [bolete-operations-agent](https://github.com/Trysac/bolete-operations-agent) | Operations agent: cross-checks WhatsApp chats against the stock sheet and shows at most 3 contradictions, each citing its chat line and sheet row; every action needs human approval. [Live demo](https://bolete-operations-agent.lovable.app) with fictional data. Built solo for #Hackathon30X. |
+| [u218-mcp-aggregator-gateway](https://github.com/Trysac/u218-mcp-aggregator-gateway) | MCP gateway that aggregates several upstream MCP servers under namespaced tool names, with per-client allow and deny rules |
+| [u021-mcp-server-template](https://github.com/Trysac/u021-mcp-server-template) | Hardened TypeScript MCP server template: zod tool schemas, Streamable HTTP with Origin checks, bearer tokens and rate limits |
+| [u219-mcp-git-readonly](https://github.com/Trysac/u219-mcp-git-readonly) | Read-only MCP server for a git repository: log, diff and blame |
+| [u023-mcp-schema-lint](https://github.com/Trysac/u023-mcp-schema-lint) | Linter for MCP tool definitions: 2025-11-25 tool name rules, input schemas, description quality and token budgets |
+| [u118-mcp-client-cli](https://github.com/Trysac/u118-mcp-client-cli) | Command-line client to inspect and smoke-test MCP servers over stdio or Streamable HTTP |
+
+The MCP servers were built by my factory; Bolete was built by me with AI coding agents.
 
 ## Autonomous Software Factory
 
@@ -55,31 +68,31 @@ Where one generation is not enough, the factory's architect splits the work into
 
 **All delivered projects:** [browse the catalog](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory)
 
-## Games and apps
+## Games
 
-Projects of my own, outside the factory, each playable in the browser from its repository page. More on [itch.io](https://trysac.itch.io/).
+Games of my own, outside the factory. More on [itch.io](https://trysac.itch.io/).
 
 | Project | What it is |
 |---|---|
+| [HIT YOUR MARK](https://trysac.itch.io/hit-your-mark) | 2026 Epic AI MegaJam entry: a 1930s stunt double who edits his own takes into one film. Unreal Engine 5.8, built solo with AI agents. |
 | [g001-alba-secret-history](https://github.com/Trysac/g001-alba-secret-history) | First-person horror game (Unity 6) |
 | [g002-embervale](https://github.com/Trysac/g002-embervale) | 3D turn-based RPG (Unity 6) |
-| [g006-plunder-isles](https://github.com/Trysac/g006-plunder-isles) | 2D pirate platformer (Godot 4.7) |
 | [g007-qapaq-inqa](https://github.com/Trysac/g007-qapaq-inqa) | 2D pixel-art platformer about the Inca (Unity 6) |
+| [g006-plunder-isles](https://github.com/Trysac/g006-plunder-isles) | 2D pirate platformer (Godot 4.7) |
 | [g018-enigma-cipher](https://github.com/Trysac/g018-enigma-cipher) | Interactive Enigma rotor cipher simulator (Unity 6) |
-| [a001-fit-for-food](https://github.com/Trysac/a001-fit-for-food) | Offline calorie and weight tracker (Flutter) |
 
-**All games:** [17 games](https://github.com/Trysac?tab=repositories&q=topic%3Agame), plus the Enigma simulator and the Flutter app above.
+The GitHub repositories are playable in the browser from their pages. **All games:** [17 on GitHub](https://github.com/Trysac?tab=repositories&q=topic%3Agame) · [itch.io](https://trysac.itch.io/)
 
 ## Tech I work with
 
 - **Languages:** language-agnostic by design: the factory's 374 projects span 13 languages: Python, TypeScript, Go, Java, C#, Rust, Kotlin, C++, Ruby, PHP, Scala, Elixir and Dart.
-- **AI and agents:** Anthropic, Gemini and Vertex AI, DeepSeek, OpenAI, LangGraph, CrewAI, RAG, tool calling, structured outputs, evals, MCP
+- **AI and agents:** Anthropic, Gemini and Vertex AI, DeepSeek, RAG, tool calling, structured outputs, evals, MCP
 - **Backend and architecture:** Spring Boot, FastAPI, Node.js, microservices, Hexagonal Architecture, DDD, CQRS
-- **Data and cloud:** PostgreSQL, pgvector, Redis, AWS, Google Cloud, Azure, Docker, Kubernetes, GitHub Actions
+- **Data and cloud:** PostgreSQL, pgvector, Redis, AWS, Google Cloud, Azure, Docker, Kubernetes
 - **AI-assisted development:** Claude Code, Cursor, GitHub Copilot
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/jose-miguel-gomez-architect/) · [itch.io](https://trysac.itch.io/)
+[Portfolio](https://josemiguelgomez.dev/en/) · [LinkedIn](https://www.linkedin.com/in/jose-miguel-gomez-architect/) · [itch.io](https://trysac.itch.io/)
 
 Open to remote roles and B2B contracts.

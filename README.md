@@ -95,4 +95,6 @@ The GitHub repositories are playable in the browser from their pages. **All game
 
 [Portfolio](https://josemiguelgomez.dev/en/) · [LinkedIn](https://www.linkedin.com/in/jose-miguel-gomez-architect/) · [itch.io](https://trysac.itch.io/)
 
+[contacto@josemiguelgomez.dev](mailto:contacto@josemiguelgomez.dev)
+
 Open to remote roles and B2B contracts.

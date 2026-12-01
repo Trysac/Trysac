@@ -33,10 +33,10 @@ My main project. An autonomous factory that designs, builds, tests, audits and d
 The models write and correct the code; a deterministic pipeline decides what is accepted, under a hard budget, with every token and dollar recorded.
 
 <!-- fabrica:kpis:start -->
-Figures as of 2026-11-18, from the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/)):
+Figures as of 2026-12-01, read from GitHub and the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/) and [the portfolio](https://josemiguelgomez.dev/en/)):
 
-- **374 projects delivered** as pull requests across four assembly lines, all public under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
-- **82% delivered with no human fix** (334 of 405 work items: projects, relaunches and modules). Every hand fix is recorded as an intervention and excluded from that rate.
+- **374 projects** built by the factory, public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
+- **82% delivered with no human fix** (334 of 405 work items: projects, relaunches and modules; ledger closed 2026-11-18). Every hand fix is recorded as an intervention (60 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
 - **Model-agnostic:** the same pipeline and gates run on Anthropic, Google Gemini, Vertex AI and DeepSeek, measured side by side. API cost starts at USD 0.12 per project.
@@ -81,7 +81,7 @@ Games of my own, outside the factory. More on [itch.io](https://trysac.itch.io/)
 | [g006-plunder-isles](https://github.com/Trysac/g006-plunder-isles) | 2D pirate platformer (Godot 4.7) |
 | [g018-enigma-cipher](https://github.com/Trysac/g018-enigma-cipher) | Interactive Enigma rotor cipher simulator (Unity 6) |
 
-The GitHub repositories are playable in the browser from their pages. **All games:** [17 on GitHub](https://github.com/Trysac?tab=repositories&q=topic%3Agame) · [itch.io](https://trysac.itch.io/)
+The GitHub repositories are playable in the browser from their pages. **All games:** [<!-- fabrica:games -->18<!-- /fabrica:games --> on GitHub](https://github.com/Trysac?tab=repositories&q=topic%3Agame) · [itch.io](https://trysac.itch.io/)
 
 ## Tech I work with
 

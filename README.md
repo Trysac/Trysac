@@ -8,7 +8,7 @@
 Senior Software Engineer and AI Engineer based in Lima, Peru. I build AI systems (agents, LLM pipelines, and the evaluation and guardrails around them) and take them to production, in whatever language the problem needs.
 
 - 6+ years building backend systems, including a platform with 500K+ users and 30M+ daily transactions.
-- Designed an LLM automation pipeline that cut incident triage time by 92%, from 20 minutes to under 90 seconds.
+- Designed an LLM automation pipeline for incident triage, with risk policy as code and an audit trail. (Triage time figure withheld until confirmed; see 00a cifras triage.reduction_pct, publicable false.)
 - Currently pursuing an MS in Applied AI at Golden Gate University.
 
 **On this profile:** [AI agents and MCP servers](#ai-agents-and-mcp-servers) I build, my [autonomous software factory](#autonomous-software-factory) and what it delivered, and my own [games](#games). Private systems with live demos are on my portfolio: [josemiguelgomez.dev](https://josemiguelgomez.dev/en/).
@@ -33,7 +33,7 @@ My main project. An autonomous factory that designs, builds, tests, audits and d
 The models write and correct the code; a deterministic pipeline decides what is accepted, under a hard budget, with every token and dollar recorded.
 
 <!-- fabrica:kpis:start -->
-Figures as of 2026-12-01, read from GitHub and the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/) and [the portfolio](https://josemiguelgomez.dev/en/)):
+Figures as of 2026-12-13, read from GitHub and the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/) and [the portfolio](https://josemiguelgomez.dev/en/)):
 
 - **374 projects** built by the factory, public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
 - **82% delivered with no human fix** (334 of 405 work items: projects, relaunches and modules; ledger closed 2026-11-18). Every hand fix is recorded as an intervention (60 so far) and excluded from that rate.

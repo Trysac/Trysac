@@ -33,13 +33,13 @@ My main project. An autonomous factory that designs, builds, tests, audits and d
 The models write and correct the code; a deterministic pipeline decides what is accepted, under a hard budget, with every token and dollar recorded.
 
 <!-- fabrica:kpis:start -->
-Figures as of 2026-12-01, read from GitHub and the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/) and [the portfolio](https://josemiguelgomez.dev/en/)):
+Figures as of 2026-12-19, read from GitHub and the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/)):
 
-- **374 projects** built by the factory, public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
-- **82% delivered with no human fix** (334 of 405 work items: projects, relaunches and modules; ledger closed 2026-11-18). Every hand fix is recorded as an intervention (60 so far) and excluded from that rate.
+- **546 projects** delivered by the factory, 495 of them public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
+- **84% delivered with no human fix** (721 of 860 work items: projects, relaunches and modules). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
-- **Model-agnostic:** the same pipeline and gates run on Anthropic, Google Gemini, Vertex AI and DeepSeek, measured side by side. API cost starts at USD 0.12 per project.
+- **Model-agnostic:** the same pipeline and gates run on Anthropic, Google Gemini, Vertex AI, DeepSeek and Huawei Cloud, measured side by side. API cost starts at USD 0.12 per project.
 - **Production quality gates on every project:** lint, types, tests with at least 80% coverage, documentation standard, secret scan, dependency audit, an independent specification audit, and CI on Linux and Windows.
 - **A team of roles, not one prompt:** analyst, architect, generator, fixer, auditor, docs writer, security engineer and visual QA, plus deterministic planning, gates and publishing.
 
@@ -85,7 +85,7 @@ The GitHub repositories are playable in the browser from their pages. **All game
 
 ## Tech I work with
 
-- **Languages:** language-agnostic by design: the factory's <!-- fabrica:shorts -->374<!-- /fabrica:shorts --> projects span <!-- fabrica:languages -->13<!-- /fabrica:languages --> languages: <!-- fabrica:language-list -->Python, TypeScript, Go, C#, Java, Rust, C++, Kotlin, PHP, Ruby, Elixir, Scala and Dart<!-- /fabrica:language-list -->.
+- **Languages:** language-agnostic by design: the factory's <!-- fabrica:shorts -->495<!-- /fabrica:shorts --> open-source projects span at least <!-- fabrica:languages -->13<!-- /fabrica:languages --> languages: <!-- fabrica:language-list -->Python, TypeScript, Go, C#, Java, Rust, C++, Kotlin, PHP, Ruby, Elixir, Scala and Dart<!-- /fabrica:language-list -->.
 - **AI and agents:** Anthropic, Gemini and Vertex AI, DeepSeek, OpenAI, LangGraph, CrewAI, RAG, tool calling, structured outputs, evals, MCP
 - **Backend and architecture:** Spring Boot, FastAPI, Node.js, microservices, Hexagonal Architecture, DDD, CQRS
 - **Data and cloud:** PostgreSQL, pgvector, Redis, AWS, Google Cloud, Azure, Docker, Kubernetes, GitHub Actions

@@ -35,8 +35,8 @@ The models write and correct the code; a deterministic pipeline decides what is 
 <!-- fabrica:kpis:start -->
 Figures as of 2026-12-19, read from GitHub and the factory's ledger (the same numbers as the [live page](https://trysac.github.io/autonomous-software-factory/)):
 
-- **546 projects** delivered by the factory, 495 of them public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
-- **84% delivered with no human fix** (721 of 860 work items: projects, relaunches and modules). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
+- **547 projects** delivered by the factory, 495 of them public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
+- **84% delivered with no human fix** (722 of 860 work items: projects, relaunches and modules). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
 - **Model-agnostic:** the same pipeline and gates run on Anthropic, Google Gemini, Vertex AI, DeepSeek and Huawei Cloud, measured side by side. API cost starts at USD 0.12 per project.

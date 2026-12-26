@@ -39,6 +39,8 @@ Figures as of 2026-12-19, read from GitHub and the factory's ledger (the same nu
 - **84% delivered with no human fix** (722 of 860 work items: projects, relaunches and modules). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
+The 495 are 419 utilities and 76 agent-skill packs; the other 24 skill packs on this profile are not counted. The remaining 52 projects are private SaaS systems: for them, delivered means that their server modules passed the gates, not that a finished product is in operation.
+
 - **Model-agnostic:** the same pipeline and gates run on Anthropic, Google Gemini, Vertex AI, DeepSeek and Huawei Cloud, measured side by side. API cost starts at USD 0.12 per project.
 - **Production quality gates on every project:** lint, types, tests with at least 80% coverage, documentation standard, secret scan, dependency audit, an independent specification audit, and CI on Linux and Windows.
 - **A team of roles, not one prompt:** analyst, architect, generator, fixer, auditor, docs writer, security engineer and visual QA, plus deterministic planning, gates and publishing.
